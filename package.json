@@ -1,0 +1,25 @@
+{
+  "name": "@codeaustral-oss/local-service-unit-economics",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Route density, truck utilization, equipment payback, and EBITDA calculator for unglamorous high-margin local service businesses.",
+  "main": "calc.mjs",
+  "scripts": {
+    "test": "node --test test.mjs"
+  },
+  "keywords": [
+    "unit-economics",
+    "local-service",
+    "portable-sanitation",
+    "dumpster-rental",
+    "septic",
+    "small-business",
+    "ebitda"
+  ],
+  "license": "MIT",
+  "homepage": "https://codeaustral-oss.github.io/local-service-unit-economics/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/codeaustral-oss/local-service-unit-economics.git"
+  }
+}
